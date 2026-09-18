@@ -1,0 +1,5 @@
+# large / regenerable artifacts — see setup.sh
+models/
+llama.cpp/
+Bonsai-demo/
+*.log
