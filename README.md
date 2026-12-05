@@ -53,3 +53,17 @@ Bonsai-demo/    (ignored) upstream demo repo, for reference
 3. Declare pi's `contextWindow` ~25% below the server's `-c`, or one large
    tool result can overshoot the server limit before pi's auto-compaction
    fires, and the compaction request itself then fails.
+
+## Scenario evaluations
+
+[tests/README.md](tests/README.md) documents the sequential support-chat,
+invoice/CRM extraction, and triage evaluations. They compare **medium and xhigh**
+with audited production-shaped inputs, evaluator-only gold labels, and recorded
+quality, completion, and latency measurements.
+
+```bash
+python3 -m unittest discover -s tests -p 'test_*.py'
+python3 tests/evaluate.py --output tests/results/my-run --repeats 2
+```
+
+[Measured performance and issue report](tests/PERFORMANCE_REPORT.md): 220 sequential case runs, including the quality-based early stop of medium.

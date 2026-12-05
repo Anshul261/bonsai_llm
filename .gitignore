@@ -3,3 +3,7 @@ models/
 llama.cpp/
 Bonsai-demo/
 *.log
+__pycache__/
+*.pyc
+# Raw benchmark traces and generated invoice images are reproducible locally.
+tests/results/
